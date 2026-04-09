@@ -1,0 +1,10 @@
+# 独立环境名，勿在 (base) 里 pip install 本项目依赖
+# 使用: mamba env create -f environment.yml   或   conda env create -f environment.yml
+name: paper-reading-agent
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10,<3.13
+  - pip
+  - pip:
+      - -r requirements.txt

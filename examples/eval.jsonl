@@ -1,0 +1,15 @@
+{"id":"q001","question":"What is the main contribution described in the papers?","must_cite":true}
+{"id":"q002","question":"Summarize how retrieval augmented generation is discussed.","must_cite":true}
+{"id":"q003","question":"What evaluation metrics or benchmarks are mentioned?","must_cite":true}
+{"id":"q004","question":"How does the work relate to transformer architectures?","must_cite":true}
+{"id":"q005","question":"What limitations or future work are stated?","must_cite":true}
+{"id":"q006","question":"Describe the experimental setup if any is outlined.","must_cite":true}
+{"id":"q007","question":"What datasets are referenced in the text?","must_cite":true}
+{"id":"q008","question":"Explain any method for chunking or indexing documents.","must_cite":true}
+{"id":"q009","question":"What is the role of citations in the described system?","must_cite":true}
+{"id":"q010","question":"List key technical terms that appear across the corpus.","must_cite":true}
+{"id":"q011","question":"What problem does the paper claim to solve?","must_cite":true}
+{"id":"q012","question":"Are there comparisons to prior baselines? Summarize.","must_cite":true}
+{"id":"q013","question":"What hardware or compute assumptions are discussed?","must_cite":false}
+{"id":"q014","question":"Does the material discuss open-source releases or code?","must_cite":true}
+{"id":"q015","question":"What definitions of grounding or faithfulness appear?","must_cite":true}
